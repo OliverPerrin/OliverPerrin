@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://oliverperrin.com">Website</a> ·
   <a href="https://linkedin.com/in/oliverperrin">LinkedIn</a> ·
-  <a href="https://liminalml.substack.com">Writing</a> ·
+  <a href="https://oliverperrin.com/writing/">Writing</a> ·
   <a href="https://x.com/olivertperrin">X</a> ·
   <a href="mailto:oliver.t.perrin@gmail.com">Email</a>
 </p>
