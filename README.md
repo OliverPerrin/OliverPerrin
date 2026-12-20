@@ -1,6 +1,6 @@
 <h1 align="center">Oliver Perrin</h1>
 
-<p align="center">ML Engineer on the founding team at a stealth startup.</p>
+<p align="center">Lead ML Engineer on the founding team at a stealth startup.</p>
 
 <p align="center">
   <a href="https://oliverperrin.com">Website</a> ·
